@@ -1,0 +1,386 @@
+Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,HTHG,HTAG,FixtureId
+TR2,09/08/2024,,Sakaryaspor,Keçiörengücü,1,1,0,0,1261285
+TR2,10/08/2024,,Yeni Malatyaspor,Pendikspor,0,3,,,1261288
+TR2,10/08/2024,,İstanbulspor,Manisa F.K.,3,2,2,1,1261282
+TR2,10/08/2024,,Adanaspor,Esenler Erokspor,2,1,1,0,1261287
+TR2,10/08/2024,,Kocaelispor,Gençlerbirliği S.K.,2,1,0,1,1261286
+TR2,11/08/2024,,Bandırmaspor,Erzurumspor FK,3,2,0,0,1261284
+TR2,11/08/2024,,Boluspor,Iğdır FK,0,1,0,1,1261279
+TR2,11/08/2024,,Fatih Karagümrük,Amed,0,0,0,0,1261283
+TR2,11/08/2024,,Ankaragücü,Şanlıurfaspor,2,0,0,0,1261281
+TR2,12/08/2024,,Ümraniyespor,Çorum FK,3,0,1,0,1261280
+TR2,16/08/2024,,Pendikspor,Kocaelispor,1,2,0,1,1261293
+TR2,17/08/2024,,Keçiörengücü,Bandırmaspor,1,2,1,1,1261294
+TR2,17/08/2024,,Erzurumspor FK,Ankaragücü,1,0,1,0,1261295
+TR2,17/08/2024,,Manisa F.K.,Sakaryaspor,2,2,0,1,1261296
+TR2,18/08/2024,,Iğdır FK,Adanaspor,6,1,3,1,1261290
+TR2,18/08/2024,,Gençlerbirliği S.K.,Boluspor,1,1,0,1,1261291
+TR2,18/08/2024,,Çorum FK,Fatih Karagümrük,2,2,1,0,1261298
+TR2,18/08/2024,,Şanlıurfaspor,Ümraniyespor,3,1,2,0,1261289
+TR2,19/08/2024,,Amed,İstanbulspor,0,1,0,0,1261297
+TR2,23/08/2024,,Kocaelispor,Erzurumspor FK,1,0,1,0,1261306
+TR2,24/08/2024,,Iğdır FK,Gençlerbirliği S.K.,0,0,0,0,1261300
+TR2,24/08/2024,,Fatih Karagümrük,Manisa F.K.,0,2,0,2,1261303
+TR2,24/08/2024,,Ankaragücü,Ümraniyespor,0,1,0,1,1261301
+TR2,24/08/2024,,Boluspor,Esenler Erokspor,2,1,1,0,1261299
+TR2,25/08/2024,,Bandırmaspor,Çorum FK,0,0,0,0,1261304
+TR2,25/08/2024,,Yeni Malatyaspor,Keçiörengücü,0,1,0,0,1261308
+TR2,25/08/2024,,Adanaspor,Pendikspor,3,4,1,2,1261307
+TR2,26/08/2024,,İstanbulspor,Şanlıurfaspor,3,0,2,0,1261302
+TR2,28/08/2024,,Sakaryaspor,Amed,0,0,0,0,1261305
+TR2,30/08/2024,,Manisa F.K.,Adanaspor,0,0,0,0,1261316
+TR2,30/08/2024,,Esenler Erokspor,Gençlerbirliği S.K.,1,2,1,2,1261312
+TR2,31/08/2024,,Keçiörengücü,Boluspor,1,1,1,1,1261314
+TR2,31/08/2024,,Ümraniyespor,Fatih Karagümrük,2,2,2,0,1261310
+TR2,31/08/2024,,Şanlıurfaspor,Bandırmaspor,3,2,2,2,1261309
+TR2,31/08/2024,,Çorum FK,Sakaryaspor,1,1,0,1,1261318
+TR2,01/09/2024,,Erzurumspor FK,Yeni Malatyaspor,3,0,1,0,1261315
+TR2,01/09/2024,,Ankaragücü,İstanbulspor,2,1,1,0,1261311
+TR2,01/09/2024,,Pendikspor,Iğdır FK,0,2,0,1,1261313
+TR2,02/09/2024,,Amed,Kocaelispor,3,0,1,0,1261317
+TR2,13/09/2024,,Boluspor,Pendikspor,1,2,0,1,1261319
+TR2,14/09/2024,,Yeni Malatyaspor,Çorum FK,0,4,0,2,1261328
+TR2,14/09/2024,,Bandırmaspor,Amed,0,1,0,1,1261324
+TR2,14/09/2024,,İstanbulspor,Ümraniyespor,3,0,1,0,1261322
+TR2,14/09/2024,,Sakaryaspor,Şanlıurfaspor,2,0,0,0,1261325
+TR2,15/09/2024,,Fatih Karagümrük,Ankaragücü,3,2,2,0,1261323
+TR2,15/09/2024,,Iğdır FK,Esenler Erokspor,1,2,1,0,1261320
+TR2,15/09/2024,,Gençlerbirliği S.K.,Erzurumspor FK,1,0,0,0,1261321
+TR2,15/09/2024,,Kocaelispor,Manisa F.K.,1,2,1,0,1261326
+TR2,16/09/2024,,Adanaspor,Keçiörengücü,1,1,0,0,1261327
+TR2,20/09/2024,,Erzurumspor FK,Esenler Erokspor,2,0,0,0,1261335
+TR2,20/09/2024,,Manisa F.K.,Yeni Malatyaspor,5,1,3,1,1261336
+TR2,21/09/2024,,Pendikspor,Gençlerbirliği S.K.,0,1,0,0,1261333
+TR2,21/09/2024,,Ankaragücü,Sakaryaspor,2,1,1,1,1261331
+TR2,21/09/2024,,Amed,Boluspor,1,1,0,0,1261337
+TR2,22/09/2024,,Ümraniyespor,Adanaspor,5,2,3,1,1261330
+TR2,22/09/2024,,Keçiörengücü,Iğdır FK,2,0,2,0,1261334
+TR2,22/09/2024,,İstanbulspor,Bandırmaspor,0,0,0,0,1261332
+TR2,22/09/2024,,Çorum FK,Kocaelispor,0,2,0,0,1261338
+TR2,23/09/2024,,Şanlıurfaspor,Fatih Karagümrük,1,3,1,1,1261329
+TR2,24/09/2024,,Esenler Erokspor,Yeni Malatyaspor,2,1,1,0,1261292
+TR2,27/09/2024,,Iğdır FK,Erzurumspor FK,1,2,0,0,1261340
+TR2,28/09/2024,,Bandırmaspor,Ankaragücü,2,0,1,0,1261344
+TR2,28/09/2024,,Gençlerbirliği S.K.,Keçiörengücü,0,1,0,1,1261341
+TR2,28/09/2024,,Boluspor,Manisa F.K.,2,0,0,0,1261339
+TR2,29/09/2024,,Yeni Malatyaspor,Amed,2,4,0,2,1261348
+TR2,29/09/2024,,Sakaryaspor,Ümraniyespor,1,3,0,2,1261345
+TR2,29/09/2024,,Adanaspor,Çorum FK,0,2,0,2,1261347
+TR2,29/09/2024,,Esenler Erokspor,Pendikspor,4,0,2,0,1261342
+TR2,30/09/2024,,Fatih Karagümrük,İstanbulspor,1,0,1,0,1261343
+TR2,30/09/2024,,Kocaelispor,Şanlıurfaspor,0,0,0,0,1261346
+TR2,04/10/2024,,Erzurumspor FK,Boluspor,1,0,1,0,1261355
+TR2,04/10/2024,,Çorum FK,Iğdır FK,0,0,0,0,1261358
+TR2,05/10/2024,,Ümraniyespor,Bandırmaspor,1,1,0,0,1261350
+TR2,05/10/2024,,Ankaragücü,Adanaspor,0,0,0,0,1261351
+TR2,05/10/2024,,Fatih Karagümrük,Sakaryaspor,4,0,1,0,1261353
+TR2,05/10/2024,,Şanlıurfaspor,Yeni Malatyaspor,3,0,0,0,1261349
+TR2,06/10/2024,,Keçiörengücü,Pendikspor,1,1,0,1,1261354
+TR2,06/10/2024,,Manisa F.K.,Gençlerbirliği S.K.,1,0,1,0,1261356
+TR2,06/10/2024,,İstanbulspor,Kocaelispor,0,3,0,2,1261352
+TR2,06/10/2024,,Amed,Esenler Erokspor,0,4,0,2,1261357
+TR2,18/10/2024,,Yeni Malatyaspor,Ankaragücü,0,3,0,2,1261368
+TR2,19/10/2024,,Bandırmaspor,Fatih Karagümrük,1,0,1,0,1261364
+TR2,19/10/2024,,Gençlerbirliği S.K.,Amed,1,1,1,1,1261361
+TR2,19/10/2024,,Adanaspor,Şanlıurfaspor,1,4,0,2,1261367
+TR2,19/10/2024,,Kocaelispor,Ümraniyespor,1,0,0,0,1261366
+TR2,20/10/2024,,Pendikspor,Erzurumspor FK,0,0,0,0,1261363
+TR2,20/10/2024,,Boluspor,Çorum FK,2,0,1,0,1261359
+TR2,20/10/2024,,Iğdır FK,Manisa F.K.,1,0,1,0,1261360
+TR2,20/10/2024,,Sakaryaspor,İstanbulspor,3,1,1,1,1261365
+TR2,21/10/2024,,Esenler Erokspor,Keçiörengücü,2,2,2,1,1261362
+TR2,25/10/2024,,Fatih Karagümrük,Adanaspor,4,0,2,0,1261373
+TR2,26/10/2024,,Ümraniyespor,Yeni Malatyaspor,2,0,1,0,1261370
+TR2,26/10/2024,,Çorum FK,Gençlerbirliği S.K.,1,0,0,0,1261378
+TR2,26/10/2024,,Şanlıurfaspor,Iğdır FK,3,3,0,0,1261369
+TR2,26/10/2024,,Ankaragücü,Kocaelispor,4,2,2,1,1261371
+TR2,27/10/2024,,Bandırmaspor,Sakaryaspor,3,2,2,2,1261374
+TR2,27/10/2024,,Erzurumspor FK,Keçiörengücü,4,0,2,0,1261375
+TR2,27/10/2024,,Amed,Pendikspor,0,1,0,1,1261377
+TR2,27/10/2024,,İstanbulspor,Boluspor,1,2,1,2,1261372
+TR2,28/10/2024,,Manisa F.K.,Esenler Erokspor,0,1,0,1,1261376
+TR2,01/11/2024,,Boluspor,Ümraniyespor,3,0,1,0,1261379
+TR2,02/11/2024,,Keçiörengücü,Çorum FK,2,3,2,1,1261384
+TR2,02/11/2024,,Adanaspor,Bandırmaspor,0,1,0,1,1261387
+TR2,02/11/2024,,Esenler Erokspor,Şanlıurfaspor,1,1,1,1,1261382
+TR2,02/11/2024,,Kocaelispor,Fatih Karagümrük,2,1,0,0,1261386
+TR2,03/11/2024,,Yeni Malatyaspor,Sakaryaspor,0,2,0,1,1261388
+TR2,03/11/2024,,Erzurumspor FK,Amed,2,0,1,0,1261385
+TR2,03/11/2024,,Iğdır FK,Ankaragücü,1,0,1,0,1261380
+TR2,04/11/2024,,Gençlerbirliği S.K.,İstanbulspor,2,1,0,1,1261381
+TR2,04/11/2024,,Pendikspor,Manisa F.K.,1,0,0,0,1261383
+TR2,08/11/2024,,Ankaragücü,Esenler Erokspor,3,0,0,0,1261391
+TR2,08/11/2024,,Ümraniyespor,Iğdır FK,0,1,0,1,1261390
+TR2,09/11/2024,,İstanbulspor,Adanaspor,0,0,0,0,1261392
+TR2,09/11/2024,,Amed,Keçiörengücü,0,0,0,0,1261397
+TR2,09/11/2024,,Fatih Karagümrük,Yeni Malatyaspor,6,1,4,1,1261393
+TR2,09/11/2024,,Çorum FK,Pendikspor,1,0,1,0,1261398
+TR2,10/11/2024,,Bandırmaspor,Boluspor,2,0,1,0,1261394
+TR2,10/11/2024,,Şanlıurfaspor,Gençlerbirliği S.K.,3,1,0,0,1261389
+TR2,10/11/2024,,Manisa F.K.,Erzurumspor FK,2,0,1,0,1261396
+TR2,10/11/2024,,Sakaryaspor,Kocaelispor,0,1,0,1,1261395
+TR2,22/11/2024,,Pendikspor,Ümraniyespor,2,2,2,0,1261403
+TR2,23/11/2024,,Yeni Malatyaspor,İstanbulspor,1,4,0,2,1261408
+TR2,23/11/2024,,Keçiörengücü,Manisa F.K.,4,0,1,0,1261404
+TR2,23/11/2024,,Boluspor,Şanlıurfaspor,1,0,1,0,1261399
+TR2,23/11/2024,,Gençlerbirliği S.K.,Ankaragücü,1,0,0,0,1261401
+TR2,24/11/2024,,Erzurumspor FK,Fatih Karagümrük,1,3,0,2,1261405
+TR2,24/11/2024,,Adanaspor,Sakaryaspor,1,1,0,0,1261407
+TR2,24/11/2024,,Esenler Erokspor,Çorum FK,2,2,0,2,1261402
+TR2,24/11/2024,,Kocaelispor,Bandırmaspor,2,2,1,1,1261406
+TR2,25/11/2024,,Iğdır FK,Amed,1,1,1,0,1261400
+TR2,29/11/2024,,Kocaelispor,Adanaspor,2,0,1,0,1261416
+TR2,30/11/2024,,Amed,Manisa F.K.,3,2,2,0,1261417
+TR2,30/11/2024,,Bandırmaspor,Yeni Malatyaspor,2,0,1,0,1261414
+TR2,30/11/2024,,İstanbulspor,Iğdır FK,4,0,2,0,1261412
+TR2,30/11/2024,,Çorum FK,Erzurumspor FK,0,1,0,1,1261418
+TR2,01/12/2024,,Ümraniyespor,Gençlerbirliği S.K.,3,3,1,0,1261410
+TR2,01/12/2024,,Ankaragücü,Pendikspor,1,1,1,0,1261411
+TR2,01/12/2024,,Şanlıurfaspor,Keçiörengücü,0,2,0,0,1261409
+TR2,01/12/2024,,Fatih Karagümrük,Esenler Erokspor,1,0,0,0,1261413
+TR2,02/12/2024,,Sakaryaspor,Boluspor,2,1,1,1,1261415
+TR2,07/12/2024,,Yeni Malatyaspor,Kocaelispor,1,3,0,2,1261428
+TR2,07/12/2024,,Erzurumspor FK,Adanaspor,1,0,0,0,1261425
+TR2,07/12/2024,,Manisa F.K.,Çorum FK,0,1,0,1,1261426
+TR2,07/12/2024,,Iğdır FK,Bandırmaspor,0,1,0,1,1261420
+TR2,08/12/2024,,Keçiörengücü,İstanbulspor,2,1,2,0,1261424
+TR2,08/12/2024,,Gençlerbirliği S.K.,Fatih Karagümrük,1,0,0,0,1261421
+TR2,08/12/2024,,Boluspor,Ankaragücü,2,3,1,2,1261419
+TR2,08/12/2024,,Pendikspor,Sakaryaspor,3,0,3,0,1261423
+TR2,09/12/2024,,Amed,Şanlıurfaspor,2,1,1,1,1261427
+TR2,09/12/2024,,Esenler Erokspor,Ümraniyespor,0,1,0,0,1261422
+TR2,13/12/2024,,Ankaragücü,Manisa F.K.,0,1,0,0,1261431
+TR2,13/12/2024,,Adanaspor,Yeni Malatyaspor,3,1,0,1,1261437
+TR2,14/12/2024,,İstanbulspor,Erzurumspor FK,3,2,1,1,1261432
+TR2,14/12/2024,,Şanlıurfaspor,Pendikspor,2,1,1,1,1261429
+TR2,14/12/2024,,Fatih Karagümrük,Boluspor,2,2,0,2,1261433
+TR2,14/12/2024,,Sakaryaspor,Iğdır FK,2,1,2,1,1261435
+TR2,15/12/2024,,Bandırmaspor,Gençlerbirliği S.K.,2,2,1,1,1261434
+TR2,15/12/2024,,Ümraniyespor,Keçiörengücü,1,2,1,0,1261430
+TR2,15/12/2024,,Çorum FK,Amed,1,1,0,0,1261438
+TR2,15/12/2024,,Kocaelispor,Esenler Erokspor,0,2,0,1,1261436
+TR2,21/12/2024,,Erzurumspor FK,Sakaryaspor,0,0,0,0,1261445
+TR2,21/12/2024,,Iğdır FK,Yeni Malatyaspor,3,0,2,0,1261440
+TR2,21/12/2024,,Manisa F.K.,Şanlıurfaspor,2,1,1,0,1261446
+TR2,21/12/2024,,Pendikspor,İstanbulspor,1,1,0,1,1261443
+TR2,22/12/2024,,Keçiörengücü,Fatih Karagümrük,0,1,0,1,1261444
+TR2,22/12/2024,,Boluspor,Kocaelispor,1,3,1,0,1261439
+TR2,22/12/2024,,Esenler Erokspor,Bandırmaspor,1,1,0,1,1261442
+TR2,22/12/2024,,Çorum FK,Ankaragücü,1,1,0,0,1261448
+TR2,23/12/2024,,Gençlerbirliği S.K.,Adanaspor,0,2,0,1,1261441
+TR2,23/12/2024,,Amed,Ümraniyespor,2,0,2,0,1261447
+TR2,03/01/2025,,Kocaelispor,Iğdır FK,3,0,2,0,1261456
+TR2,04/01/2025,,Yeni Malatyaspor,Boluspor,2,4,1,2,1261458
+TR2,04/01/2025,,Şanlıurfaspor,Çorum FK,0,0,0,0,1261449
+TR2,04/01/2025,,Ankaragücü,Keçiörengücü,2,0,1,0,1261451
+TR2,04/01/2025,,Fatih Karagümrük,Pendikspor,0,2,0,2,1261453
+TR2,05/01/2025,,Ümraniyespor,Erzurumspor FK,0,0,0,0,1261450
+TR2,05/01/2025,,Bandırmaspor,Manisa F.K.,2,3,0,3,1261454
+TR2,05/01/2025,,İstanbulspor,Esenler Erokspor,4,0,1,0,1261452
+TR2,05/01/2025,,Adanaspor,Amed,0,0,0,0,1261457
+TR2,06/01/2025,,Sakaryaspor,Gençlerbirliği S.K.,0,0,0,0,1261455
+TR2,10/01/2025,,Pendikspor,Bandırmaspor,1,1,1,0,1261463
+TR2,11/01/2025,,Iğdır FK,Fatih Karagümrük,0,1,0,0,1261460
+TR2,11/01/2025,,Esenler Erokspor,Sakaryaspor,1,1,1,0,1261462
+TR2,12/01/2025,,Erzurumspor FK,Şanlıurfaspor,0,1,0,0,1261465
+TR2,12/01/2025,,Keçiörengücü,Kocaelispor,0,1,0,1,1261464
+TR2,12/01/2025,,Boluspor,Adanaspor,3,1,2,0,1261459
+TR2,12/01/2025,,Amed,Ankaragücü,1,0,0,0,1261467
+TR2,12/01/2025,,Gençlerbirliği S.K.,Yeni Malatyaspor,3,0,1,0,1261461
+TR2,13/01/2025,,Çorum FK,İstanbulspor,3,1,1,0,1261468
+TR2,13/01/2025,,Manisa F.K.,Ümraniyespor,0,3,0,3,1261466
+TR2,17/01/2025,,Şanlıurfaspor,Ankaragücü,0,1,0,0,1261471
+TR2,18/01/2025,,Erzurumspor FK,Bandırmaspor,2,0,0,0,1261474
+TR2,18/01/2025,,Amed,Fatih Karagümrük,1,1,0,1,1261473
+TR2,18/01/2025,,Esenler Erokspor,Adanaspor,1,0,0,0,1261477
+TR2,18/01/2025,,Çorum FK,Ümraniyespor,3,1,1,0,1261470
+TR2,19/01/2025,,Keçiörengücü,Sakaryaspor,2,3,1,2,1261475
+TR2,19/01/2025,,Iğdır FK,Boluspor,0,1,0,0,1261469
+TR2,19/01/2025,,Pendikspor,Yeni Malatyaspor,4,0,0,0,1261478
+TR2,19/01/2025,,Manisa F.K.,İstanbulspor,0,1,0,0,1261472
+TR2,20/01/2025,,Gençlerbirliği S.K.,Kocaelispor,1,0,1,0,1261476
+TR2,24/01/2025,,Ümraniyespor,Şanlıurfaspor,1,0,1,0,1261479
+TR2,25/01/2025,,Yeni Malatyaspor,Esenler Erokspor,0,1,0,1,1261482
+TR2,25/01/2025,,Boluspor,Gençlerbirliği S.K.,0,2,0,0,1261481
+TR2,25/01/2025,,İstanbulspor,Amed,1,0,0,0,1261487
+TR2,25/01/2025,,Adanaspor,Iğdır FK,0,0,0,0,1261480
+TR2,26/01/2025,,Ankaragücü,Erzurumspor FK,1,2,0,1,1261485
+TR2,26/01/2025,,Bandırmaspor,Keçiörengücü,1,2,0,1,1261484
+TR2,26/01/2025,,Fatih Karagümrük,Çorum FK,1,0,1,0,1261488
+TR2,26/01/2025,,Kocaelispor,Pendikspor,3,0,0,0,1261483
+TR2,27/01/2025,,Sakaryaspor,Manisa F.K.,1,2,0,1,1261486
+TR2,31/01/2025,,Çorum FK,Bandırmaspor,4,0,2,0,1261494
+TR2,01/02/2025,,Erzurumspor FK,Kocaelispor,1,1,0,1,1261496
+TR2,01/02/2025,,Keçiörengücü,Yeni Malatyaspor,7,0,2,0,1261498
+TR2,01/02/2025,,Gençlerbirliği S.K.,Iğdır FK,2,0,1,0,1261490
+TR2,01/02/2025,,Pendikspor,Adanaspor,1,0,1,0,1261497
+TR2,02/02/2025,,Ümraniyespor,Ankaragücü,2,1,1,1,1261491
+TR2,02/02/2025,,Şanlıurfaspor,İstanbulspor,1,0,0,0,1261492
+TR2,02/02/2025,,Amed,Sakaryaspor,2,2,0,1,1261495
+TR2,02/02/2025,,Manisa F.K.,Fatih Karagümrük,2,2,2,2,1261493
+TR2,02/02/2025,,Esenler Erokspor,Boluspor,1,1,1,0,1261489
+TR2,07/02/2025,,Gençlerbirliği S.K.,Esenler Erokspor,1,1,0,1,1261502
+TR2,08/02/2025,,Yeni Malatyaspor,Erzurumspor FK,0,7,0,3,1261505
+TR2,08/02/2025,,Iğdır FK,Pendikspor,1,0,0,0,1261503
+TR2,08/02/2025,,Adanaspor,Manisa F.K.,2,1,1,0,1261506
+TR2,08/02/2025,,Sakaryaspor,Çorum FK,2,1,1,1,1261508
+TR2,08/02/2025,,Kocaelispor,Amed,1,0,1,0,1261507
+TR2,09/02/2025,,Boluspor,Keçiörengücü,1,1,0,1,1261504
+TR2,09/02/2025,,Bandırmaspor,Şanlıurfaspor,3,2,1,2,1261499
+TR2,09/02/2025,,İstanbulspor,Ankaragücü,1,0,0,0,1261501
+TR2,09/02/2025,,Fatih Karagümrük,Ümraniyespor,1,0,0,0,1261500
+TR2,11/02/2025,,Çorum FK,Yeni Malatyaspor,2,0,1,0,1261518
+TR2,11/02/2025,,Manisa F.K.,Kocaelispor,0,2,0,0,1261516
+TR2,12/02/2025,,Erzurumspor FK,Gençlerbirliği S.K.,1,2,1,1,1261511
+TR2,12/02/2025,,Keçiörengücü,Adanaspor,3,0,1,0,1261517
+TR2,12/02/2025,,Esenler Erokspor,Iğdır FK,3,1,0,1,1261510
+TR2,12/02/2025,,Amed,Bandırmaspor,2,1,1,0,1261514
+TR2,13/02/2025,,Pendikspor,Boluspor,1,0,1,0,1261509
+TR2,13/02/2025,,Şanlıurfaspor,Sakaryaspor,0,1,0,0,1261515
+TR2,13/02/2025,,Ankaragücü,Fatih Karagümrük,0,1,0,0,1261513
+TR2,13/02/2025,,Ümraniyespor,İstanbulspor,2,1,1,1,1261512
+TR2,15/02/2025,,Yeni Malatyaspor,Manisa F.K.,0,6,0,2,1261526
+TR2,15/02/2025,,Kocaelispor,Çorum FK,2,0,1,0,1261528
+TR2,16/02/2025,,Boluspor,Amed,0,0,0,0,1261527
+TR2,16/02/2025,,Iğdır FK,Keçiörengücü,3,0,1,0,1261524
+TR2,16/02/2025,,Gençlerbirliği S.K.,Pendikspor,3,0,2,0,1261523
+TR2,16/02/2025,,Esenler Erokspor,Erzurumspor FK,1,2,0,2,1261525
+TR2,17/02/2025,,Bandırmaspor,İstanbulspor,1,0,1,0,1261522
+TR2,17/02/2025,,Adanaspor,Ümraniyespor,1,1,0,0,1261520
+TR2,17/02/2025,,Fatih Karagümrük,Şanlıurfaspor,1,1,1,0,1261519
+TR2,17/02/2025,,Sakaryaspor,Ankaragücü,2,2,1,0,1261521
+TR2,21/02/2025,,Manisa F.K.,Boluspor,0,2,0,1,1261529
+TR2,22/02/2025,,Keçiörengücü,Gençlerbirliği S.K.,3,3,1,3,1261531
+TR2,22/02/2025,,Şanlıurfaspor,Kocaelispor,0,0,0,0,1261536
+TR2,22/02/2025,,Çorum FK,Adanaspor,1,1,0,1,1261537
+TR2,22/02/2025,,Ankaragücü,Bandırmaspor,4,0,1,0,1261534
+TR2,22/02/2025,,İstanbulspor,Fatih Karagümrük,2,0,0,0,1261533
+TR2,23/02/2025,,Erzurumspor FK,Iğdır FK,0,0,0,0,1261530
+TR2,23/02/2025,,Pendikspor,Esenler Erokspor,2,2,2,1,1261532
+TR2,23/02/2025,,Amed,Yeni Malatyaspor,4,0,3,0,1261538
+TR2,23/02/2025,,Ümraniyespor,Sakaryaspor,0,0,0,0,1261535
+TR2,28/02/2025,,Gençlerbirliği S.K.,Manisa F.K.,3,0,3,0,1261546
+TR2,01/03/2025,,Yeni Malatyaspor,Şanlıurfaspor,1,4,0,3,1261539
+TR2,01/03/2025,,Esenler Erokspor,Amed,1,1,1,1,1261547
+TR2,01/03/2025,,Iğdır FK,Çorum FK,1,0,1,0,1261548
+TR2,01/03/2025,,Pendikspor,Keçiörengücü,0,2,0,0,1261544
+TR2,02/03/2025,,Boluspor,Erzurumspor FK,0,0,0,0,1261545
+TR2,02/03/2025,,Bandırmaspor,Ümraniyespor,2,0,1,0,1261540
+TR2,02/03/2025,,Adanaspor,Ankaragücü,2,0,1,0,1261541
+TR2,02/03/2025,,Sakaryaspor,Fatih Karagümrük,1,3,1,0,1261543
+TR2,03/03/2025,,Kocaelispor,İstanbulspor,1,1,1,0,1261542
+TR2,04/03/2025,,Manisa F.K.,Iğdır FK,0,1,0,0,1261550
+TR2,04/03/2025,,Amed,Gençlerbirliği S.K.,1,1,0,1,1261551
+TR2,05/03/2025,,Keçiörengücü,Esenler Erokspor,2,2,1,0,1261552
+TR2,05/03/2025,,Şanlıurfaspor,Adanaspor,1,2,1,1,1261557
+TR2,05/03/2025,,Çorum FK,Boluspor,0,2,0,0,1261549
+TR2,05/03/2025,,Fatih Karagümrük,Bandırmaspor,1,2,0,1,1261554
+TR2,06/03/2025,,Erzurumspor FK,Pendikspor,2,4,2,1,1261553
+TR2,06/03/2025,,Ankaragücü,Yeni Malatyaspor,3,0,2,0,1261558
+TR2,06/03/2025,,İstanbulspor,Sakaryaspor,3,0,2,0,1261555
+TR2,06/03/2025,,Ümraniyespor,Kocaelispor,1,1,1,0,1261556
+TR2,08/03/2025,,Iğdır FK,Şanlıurfaspor,2,2,0,1,1261559
+TR2,08/03/2025,,Esenler Erokspor,Manisa F.K.,1,1,1,1,1261566
+TR2,09/03/2025,,Yeni Malatyaspor,Ümraniyespor,0,5,0,2,1261560
+TR2,09/03/2025,,Gençlerbirliği S.K.,Çorum FK,1,2,0,1,1261568
+TR2,09/03/2025,,Adanaspor,Fatih Karagümrük,1,2,0,1,1261563
+TR2,09/03/2025,,Sakaryaspor,Bandırmaspor,2,2,2,1,1261564
+TR2,10/03/2025,,Keçiörengücü,Erzurumspor FK,1,3,0,2,1261565
+TR2,10/03/2025,,Boluspor,İstanbulspor,1,0,1,0,1261562
+TR2,10/03/2025,,Pendikspor,Amed,0,1,0,0,1261567
+TR2,10/03/2025,,Kocaelispor,Ankaragücü,1,1,0,1,1261561
+TR2,14/03/2025,,Bandırmaspor,Adanaspor,1,0,0,0,1261577
+TR2,14/03/2025,,Şanlıurfaspor,Esenler Erokspor,0,2,0,1,1261572
+TR2,15/03/2025,,Manisa F.K.,Pendikspor,2,0,1,0,1261573
+TR2,15/03/2025,,Ümraniyespor,Boluspor,1,0,0,0,1261569
+TR2,15/03/2025,,Ankaragücü,Iğdır FK,0,4,0,1,1261570
+TR2,15/03/2025,,Sakaryaspor,Yeni Malatyaspor,5,0,3,0,1261578
+TR2,16/03/2025,,İstanbulspor,Gençlerbirliği S.K.,5,0,2,0,1261571
+TR2,16/03/2025,,Çorum FK,Keçiörengücü,3,2,1,2,1261574
+TR2,16/03/2025,,Amed,Erzurumspor FK,1,2,0,1,1261575
+TR2,16/03/2025,,Fatih Karagümrük,Kocaelispor,1,1,0,0,1261576
+TR2,28/03/2025,,Erzurumspor FK,Manisa F.K.,1,0,0,0,1261586
+TR2,28/03/2025,,Boluspor,Bandırmaspor,0,0,0,0,1261584
+TR2,28/03/2025,,Gençlerbirliği S.K.,Şanlıurfaspor,1,0,0,0,1261579
+TR2,28/03/2025,,Iğdır FK,Ümraniyespor,0,0,0,0,1261580
+TR2,29/03/2025,,Yeni Malatyaspor,Fatih Karagümrük,0,2,0,1,1261583
+TR2,29/03/2025,,Keçiörengücü,Amed,1,2,0,1,1261587
+TR2,29/03/2025,,Adanaspor,İstanbulspor,0,2,0,0,1261582
+TR2,29/03/2025,,Pendikspor,Çorum FK,2,2,0,2,1261588
+TR2,31/03/2025,,Esenler Erokspor,Ankaragücü,3,1,2,1,1261581
+TR2,31/03/2025,,Kocaelispor,Sakaryaspor,3,1,2,1,1261585
+TR2,04/04/2025,,İstanbulspor,Yeni Malatyaspor,5,0,3,0,1261598
+TR2,04/04/2025,,Amed,Iğdır FK,0,0,0,0,1261590
+TR2,04/04/2025,,Şanlıurfaspor,Boluspor,3,2,2,1,1261589
+TR2,05/04/2025,,Manisa F.K.,Keçiörengücü,1,2,1,1,1261594
+TR2,05/04/2025,,Sakaryaspor,Adanaspor,2,1,0,0,1261597
+TR2,05/04/2025,,Fatih Karagümrük,Erzurumspor FK,1,0,0,0,1261595
+TR2,05/04/2025,,Çorum FK,Esenler Erokspor,3,3,1,3,1261592
+TR2,06/04/2025,,Ümraniyespor,Pendikspor,0,0,0,0,1261593
+TR2,06/04/2025,,Bandırmaspor,Kocaelispor,2,2,0,0,1261596
+TR2,06/04/2025,,Ankaragücü,Gençlerbirliği S.K.,0,3,0,3,1261591
+TR2,08/04/2025,,Keçiörengücü,Şanlıurfaspor,4,1,1,0,1261599
+TR2,08/04/2025,,Iğdır FK,İstanbulspor,3,0,2,0,1261602
+TR2,08/04/2025,,Manisa F.K.,Amed,2,2,0,2,1261607
+TR2,09/04/2025,,Erzurumspor FK,Çorum FK,1,1,0,0,1261608
+TR2,09/04/2025,,Esenler Erokspor,Fatih Karagümrük,2,1,2,1,1261603
+TR2,09/04/2025,,Boluspor,Sakaryaspor,3,1,2,0,1261605
+TR2,09/04/2025,,Pendikspor,Ankaragücü,2,1,2,1,1261601
+TR2,10/04/2025,,Yeni Malatyaspor,Bandırmaspor,1,3,1,2,1261604
+TR2,10/04/2025,,Gençlerbirliği S.K.,Ümraniyespor,2,1,0,0,1261600
+TR2,10/04/2025,,Adanaspor,Kocaelispor,1,4,0,3,1261606
+TR2,12/04/2025,,İstanbulspor,Keçiörengücü,0,2,0,0,1261614
+TR2,12/04/2025,,Şanlıurfaspor,Amed,0,1,0,1,1261617
+TR2,13/04/2025,,Sakaryaspor,Pendikspor,1,0,0,0,1261613
+TR2,13/04/2025,,Fatih Karagümrük,Gençlerbirliği S.K.,0,0,0,0,1261611
+TR2,13/04/2025,,Ankaragücü,Boluspor,2,2,1,2,1261609
+TR2,13/04/2025,,Çorum FK,Manisa F.K.,3,2,2,1,1261616
+TR2,14/04/2025,,Bandırmaspor,Iğdır FK,1,1,1,1,1261610
+TR2,14/04/2025,,Ümraniyespor,Esenler Erokspor,1,1,0,0,1261612
+TR2,14/04/2025,,Adanaspor,Erzurumspor FK,0,3,0,1,1261615
+TR2,14/04/2025,,Kocaelispor,Yeni Malatyaspor,7,1,4,0,1261618
+TR2,18/04/2025,,Manisa F.K.,Ankaragücü,2,1,2,0,1261621
+TR2,19/04/2025,,Erzurumspor FK,İstanbulspor,1,2,0,1,1261622
+TR2,19/04/2025,,Pendikspor,Şanlıurfaspor,0,2,0,1,1261619
+TR2,19/04/2025,,Boluspor,Fatih Karagümrük,1,0,0,0,1261623
+TR2,19/04/2025,,Amed,Çorum FK,1,0,1,0,1261628
+TR2,20/04/2025,,Yeni Malatyaspor,Adanaspor,0,4,0,3,1261627
+TR2,20/04/2025,,Keçiörengücü,Ümraniyespor,0,1,0,0,1261620
+TR2,20/04/2025,,Esenler Erokspor,Kocaelispor,3,1,1,1,1261626
+TR2,20/04/2025,,Gençlerbirliği S.K.,Bandırmaspor,1,1,1,1,1261624
+TR2,21/04/2025,,Iğdır FK,Sakaryaspor,4,0,2,0,1261625
+TR2,27/04/2025,,Yeni Malatyaspor,Iğdır FK,0,9,0,3,1261630
+TR2,27/04/2025,,Ankaragücü,Çorum FK,1,0,0,0,1261638
+TR2,27/04/2025,,Adanaspor,Gençlerbirliği S.K.,0,5,0,1,1261631
+TR2,27/04/2025,,Ümraniyespor,Amed,3,0,1,0,1261637
+TR2,27/04/2025,,İstanbulspor,Pendikspor,5,2,3,1,1261633
+TR2,27/04/2025,,Bandırmaspor,Esenler Erokspor,1,0,1,0,1261632
+TR2,27/04/2025,,Fatih Karagümrük,Keçiörengücü,1,0,1,0,1261634
+TR2,27/04/2025,,Sakaryaspor,Erzurumspor FK,1,0,0,0,1261635
+TR2,27/04/2025,,Şanlıurfaspor,Manisa F.K.,1,3,0,0,1261636
+TR2,27/04/2025,,Kocaelispor,Boluspor,3,4,1,3,1261629
+TR2,04/05/2025,,Gençlerbirliği S.K.,Sakaryaspor,1,0,1,0,1261645
+TR2,04/05/2025,,Erzurumspor FK,Ümraniyespor,2,0,1,0,1261640
+TR2,04/05/2025,,Boluspor,Yeni Malatyaspor,10,1,3,1,1261648
+TR2,04/05/2025,,Amed,Adanaspor,4,0,2,0,1261647
+TR2,04/05/2025,,Keçiörengücü,Ankaragücü,2,3,1,1,1261641
+TR2,04/05/2025,,Manisa F.K.,Bandırmaspor,1,1,0,0,1261644
+TR2,04/05/2025,,Pendikspor,Fatih Karagümrük,2,0,2,0,1261643
+TR2,04/05/2025,,Çorum FK,Şanlıurfaspor,2,1,0,1,1261639
+TR2,04/05/2025,,Esenler Erokspor,İstanbulspor,0,3,0,1,1261642
+TR2,04/05/2025,,Iğdır FK,Kocaelispor,4,0,4,0,1261646
+TR2,10/05/2025,,Yeni Malatyaspor,Gençlerbirliği S.K.,0,5,0,2,1261651
+TR2,10/05/2025,,Ankaragücü,Amed,2,0,1,0,1261657
+TR2,10/05/2025,,Adanaspor,Boluspor,0,7,0,6,1261649
+TR2,10/05/2025,,Ümraniyespor,Manisa F.K.,0,1,0,0,1261656
+TR2,10/05/2025,,İstanbulspor,Çorum FK,3,0,2,0,1261658
+TR2,10/05/2025,,Bandırmaspor,Pendikspor,2,1,1,1,1261653
+TR2,10/05/2025,,Fatih Karagümrük,Iğdır FK,2,1,1,1,1261650
+TR2,10/05/2025,,Sakaryaspor,Esenler Erokspor,2,0,1,0,1261652
+TR2,10/05/2025,,Şanlıurfaspor,Erzurumspor FK,0,1,0,1,1261655
+TR2,11/05/2025,,Kocaelispor,Keçiörengücü,4,1,4,1,1261654
+TR2,15/05/2025,,Bandırmaspor,Erzurumspor FK,2,0,1,0,1375110
+TR2,15/05/2025,,İstanbulspor,Boluspor,1,2,0,0,1375111
+TR2,19/05/2025,,Boluspor,Bandırmaspor,1,4,1,1,1375701
+TR2,23/05/2025,,Bandırmaspor,Boluspor,1,0,0,0,1375702
+TR2,29/05/2025,,Fatih Karagümrük,Bandırmaspor,3,1,0,1,1376365
