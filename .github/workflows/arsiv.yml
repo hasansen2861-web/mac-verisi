@@ -1,0 +1,86 @@
+name: Arsiv (TR 1. Lig, Avustralya, Kore)
+
+# API-Football'dan sonuçları biriktirir. Günde 2 istek harcar (ilk çalışmada +3).
+on:
+  schedule:
+    - cron: '23 3 * * *'    # dünün sonuçları
+    - cron: '23 21 * * *'   # bugünün sonuçları
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  arsiv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sonuclari indir
+        env:
+          API_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: |
+          mkdir -p data
+          python3 - <<'PY'
+          import csv, json, os, urllib.request
+          from datetime import datetime, timedelta, timezone
+          KEY = os.environ.get("API_KEY", "").strip()
+          if not KEY:
+              print("API_FOOTBALL_KEY gizli anahtari yok, atlaniyor"); raise SystemExit(0)
+          LIGLER = {204: "TR2", 188: "AUS", 292: "KOR"}
+          BAS = ["Div", "Date", "Time", "HomeTeam", "AwayTeam", "FTHG", "FTAG", "HTHG", "HTAG", "FixtureId"]
+          BITTI = {"FT", "AET", "PEN"}
+          TR = timezone(timedelta(hours=3))
+
+          def api(yol):
+              r = urllib.request.Request("https://v3.football.api-sports.io/" + yol,
+                                         headers={"x-apisports-key": KEY})
+              d = json.load(urllib.request.urlopen(r, timeout=60))
+              if d.get("errors"): print("API hata:", yol, d["errors"])
+              return d.get("response") or []
+
+          def satir(f, kod):
+              t = datetime.fromisoformat(f["fixture"]["date"].replace("Z", "+00:00")).astimezone(TR)
+              ht = (f.get("score") or {}).get("halftime") or {}
+              s = lambda x: "" if x is None else str(x)
+              return [kod, t.strftime("%d/%m/%Y"), "", f["teams"]["home"]["name"], f["teams"]["away"]["name"],
+                      s(f["goals"]["home"]), s(f["goals"]["away"]), s(ht.get("home")), s(ht.get("away")),
+                      str(f["fixture"]["id"])]
+
+          def oku(yol):
+              if not os.path.exists(yol): return []
+              return list(csv.reader(open(yol, encoding="utf-8")))[1:]
+
+          def yaz(yol, satirlar):
+              satirlar.sort(key=lambda r: datetime.strptime(r[1], "%d/%m/%Y"))
+              with open(yol, "w", newline="", encoding="utf-8") as o:
+                  w = csv.writer(o); w.writerow(BAS); w.writerows(satirlar)
+
+          # 1) Ilk calismada: ucretsiz planin izin verdigi en yeni tam sezon (2024) -> eski_*.csv
+          for lid, kod in LIGLER.items():
+              yol = f"data/eski_{kod}.csv"
+              if os.path.exists(yol): continue
+              l = [satir(f, kod) for f in api(f"fixtures?league={lid}&season=2024")
+                   if f["fixture"]["status"]["short"] in BITTI]
+              yaz(yol, l); print(kod, "eski sezon:", len(l))
+
+          # 2) Dun ya da bugun biten maclar -> arsiv_*.csv (tekrarlar atlanir)
+          simdi = datetime.now(timezone.utc)
+          gun = (simdi - timedelta(days=1)) if simdi.hour < 12 else simdi
+          liste = api("fixtures?date=" + gun.strftime("%Y-%m-%d"))
+          for lid, kod in LIGLER.items():
+              yol = f"data/arsiv_{kod}.csv"
+              eski = oku(yol); var = {r[9] for r in eski if len(r) > 9}
+              yeni = [satir(f, kod) for f in liste if f["league"]["id"] == lid
+                      and f["fixture"]["status"]["short"] in BITTI and str(f["fixture"]["id"]) not in var]
+              yaz(yol, eski + yeni); print(kod, gun.date(), "yeni mac:", len(yeni), "toplam:", len(eski) + len(yeni))
+          PY
+
+      - name: Kaydet
+        run: |
+          git config user.name "veri-bot"
+          git config user.email "veri-bot@users.noreply.github.com"
+          git add data
+          git commit -m "Arsiv guncellendi $(date -u +%F_%H:%M)" || exit 0
+          git pull --rebase
+          git push
